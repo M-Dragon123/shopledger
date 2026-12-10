@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+*.bak
+.env
+data/*.tmp.json
+data/*.tmp.*
